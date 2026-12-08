@@ -2,7 +2,7 @@
    media.css — адаптивная сетка для планшетов и смартфонов
    ===================================================================== */
 @media (max-width: 1120px) {
-            .nav {
+    .nav {
         display: none;
         position: absolute;
         top: 76px;
@@ -41,13 +41,6 @@
         max-width: 320px;
     }
 
-    .floating-card--top {
-        left: 0;
-    }
-
-    .floating-card--bottom {
-        right: 0;
-    }
 }
 
 
@@ -61,6 +54,14 @@
     .header__actions .btn {
         display: none;
     }
+
+    .hero__visual {
+        /* на сколько карточка выступает за фото */
+        padding-top: clamp(3rem, 14vw, 4.5rem);
+        /* место над фото */
+        padding-bottom: 0.75rem;
+    }
+
 
     .services-grid,
     .about-pillars,
@@ -97,5 +98,12 @@
     .sticky-bar .btn {
         flex: 1;
         padding: 12px 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .brand__sub {
+        font-size: 10px;
+        letter-spacing: 0.08em;
     }
 }

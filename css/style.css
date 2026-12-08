@@ -194,7 +194,7 @@ h3,
     border-radius: 10px;
     border: 1px solid var(--border);
     background: var(--bg-card);
-    font-size: 18px;
+    color: var(--primary);
 }
 
 /* HERO */
@@ -662,9 +662,10 @@ h3,
 
 .service-card__top {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
     align-items: flex-start;
-    gap: 16px;
+    gap: 8px 16px;
 }
 
 .service-card__title {
@@ -697,11 +698,6 @@ h3,
     padding-top: 16px;
     border-top: 1px solid var(--border);
     gap: 12px;
-}
-
-.service-card__time {
-    font-size: 13px;
-    color: var(--text-muted);
 }
 
 /* ABOUT & FAQ */
@@ -820,9 +816,35 @@ h3,
     margin: 24px 0;
 }
 
+.icon {
+    display: inline-block;
+    flex: none;
+    width: 1.25rem;
+    height: 1.25rem;
+    background: currentColor;
+    -webkit-mask: var(--icon) center / contain no-repeat;
+    mask: var(--icon) center / contain no-repeat;
+}
+
+.icon--pin   { --icon: url('../img/pin.svg'); }
+.icon--clock { --icon: url('../img/clock.svg'); }
+.icon--phone { --icon: url('../img/phone.svg'); }
+.icon--map   { --icon: url('../img/map.svg'); width: 2rem; height: 2rem; }
+.icon--burger    { --icon: url('../img/burger.svg'); width: 1.5rem; height: 1.5rem; }
+.icon--close     { --icon: url('../img/close.svg'); width: 1.25rem; height: 1.25rem; }
+.service-card__time { display: inline-flex; align-items: center; gap: 6px; }
+.service-card__time .icon { width: 1rem; height: 1rem; }
+
 .contacts-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
     font-size: 16px;
     opacity: 0.95;
+}
+
+.contacts-list .icon {
+    margin-top: 0.15em;   /* выравнивание с первой строкой текста */
 }
 
 .contacts-card__btns {

@@ -2,7 +2,7 @@ const servicesData = [
     {
         cat: 'pm',
         title: 'Пудровое напыление бровей',
-        priceRub: 2300000,
+        price: 2300000,
         prefix: '',
         time: '2 часа',
         desc: 'Создаст совершенную естественную форму с мягкой тенью, а взгляд станет выразительнее.'
@@ -10,7 +10,7 @@ const servicesData = [
     {
         cat: 'pm',
         title: 'Стрелка с растушёвкой',
-        priceRub: 2300000,
+        price: 2300000,
         prefix: '',
         time: '2 – 2.5 часа',
         desc: 'Подчеркнёт глаза, визуально добавит густоты ресницам и сделает взгляд открытым.'
@@ -18,7 +18,7 @@ const servicesData = [
     {
         cat: 'pm',
         title: 'Перманентный макияж губ',
-        priceRub: 2300000,
+        price: 2300000,
         prefix: '',
         time: '2 – 2.5 часа',
         desc: 'Выровняет контур, деликатно скорректирует асимметрию и наполнит губы свежим оттенком.'
@@ -26,7 +26,7 @@ const servicesData = [
     {
         cat: 'pm',
         title: 'Межресничка',
-        priceRub: 1500000,
+        price: 1500000,
         prefix: '',
         time: '1.5 часа',
         desc: 'Заполнение межресничного пространства для эффекта густых ресниц без макияжа.'
@@ -34,7 +34,7 @@ const servicesData = [
     {
         cat: 'pm',
         title: 'Удаление старого ПМ / тату ремувером',
-        priceRub: 650000,
+        price: 650000,
         prefix: 'от ',
         time: '1 час',
         desc: 'Бережное осветление и выведение некачественного или устаревшего пигмента.'
@@ -42,16 +42,15 @@ const servicesData = [
     {
         cat: 'pm',
         title: 'Обязательная коррекция (через 1–3 месяца)',
-        // priceRub: 3500,
         prefix: '',
-        customPrice: '50% от первой процедуры',
+        customPrice:'50% цены',
         time: '1.5 часа',
         desc: 'Уплотнение цвета, заполнение пробелов и доведение результата до 100% стойкости.'
     },
     {
         cat: 'cosmo',
         title: 'Комбинированная чистка лица',
-        priceRub: 1000000,
+        price: 1000000,
         prefix: '',
         time: '1.5 – 2 часа',
         desc: 'Профессиональная косметика + ультразвук + деликатная механическая чистка, массаж и альгинатная маска.'
@@ -59,7 +58,7 @@ const servicesData = [
     {
         cat: 'cosmo',
         title: 'Ультразвуковая чистка лица',
-        priceRub: 750000,
+        price: 750000,
         prefix: '',
         time: '1 – 1.5 часа',
         desc: 'Бережное очищение пор, выравнивание тона, успокаивающий уход, массаж и альгинатная маска.'
@@ -67,7 +66,7 @@ const servicesData = [
     {
         cat: 'cosmo',
         title: 'Мезотерапия (микронидлинг)',
-        priceRub: 650000,
+        price: 650000,
         prefix: 'от ',
         time: '1 час',
         desc: 'Аппарат дермапен + мезококтейли (зона глаз с эффектом ботокса 650 000 ₫, лицо 1 000 000 ₫, лицо+шея+декольте 1 200 000 ₫).'
@@ -75,7 +74,7 @@ const servicesData = [
     {
         cat: 'cosmo',
         title: 'Удаление новообразований плазменным током',
-        priceRub: 100000,
+        price: 100000,
         prefix: 'от ',
         time: '30 – 45 мин',
         desc: 'Удаление папиллом, бородавок, кератом и атером. Перед процедурой рекомендуется консультация дерматолога.'
@@ -83,7 +82,7 @@ const servicesData = [
     {
         cat: 'brows',
         title: 'Ламинирование ресниц с окрашиванием',
-        priceRub: 550000,
+        price: 550000,
         prefix: '',
         time: '1 час',
         desc: 'Красивый естественный изгиб, укрепление и глубокое окрашивание ресниц в комплекте.'
@@ -91,7 +90,7 @@ const servicesData = [
     {
         cat: 'brows',
         title: 'Ламинирование бровей с окрашиванием',
-        priceRub: 550000,
+        price: 550000,
         prefix: '',
         time: '1 час',
         desc: 'Красивый естественный изгиб, укрепление и глубокое окрашивание бровей в комплекте.'
@@ -99,7 +98,7 @@ const servicesData = [
     {
         cat: 'brows',
         title: 'Архитектура бровей и окрашивание',
-        priceRub: 350000,
+        price: 350000,
         prefix: '',
         time: '45 мин',
         desc: 'Построение формы под черты лица, коррекция воском/пинцетом и окрашивание краской или хной.'
@@ -107,7 +106,7 @@ const servicesData = [
     {
         cat: 'brows',
         title: 'Архитектура бровей без окрашивания',
-        priceRub: 300000,
+        price: 300000,
         prefix: '',
         time: '45 мин',
         desc: 'Построение формы под черты лица, коррекция воском/пинцетом.'
@@ -115,7 +114,7 @@ const servicesData = [
     {
         cat: 'brows',
         title: 'Удаление волос с лица воском',
-        priceRub: 100000,
+        price: 100000,
         prefix: 'от ',
         time: '20 мин',
         desc: 'Деликатная восковая депиляция: усики, подбородок, межбровье, нос или уши.'
@@ -123,7 +122,7 @@ const servicesData = [
     {
         cat: 'brows',
         title: 'Окрашивание ресниц',
-        priceRub: 80000,
+        price: 80000,
         prefix: '',
         time: '20 мин',
         desc: 'Окрашивание ресниц с использованием профессиональной краски.'
@@ -135,8 +134,8 @@ let activeCat = 'pm';
 
 function formatPrice(item) {
     if (item.customPrice) return item.customPrice;
-    if (typeof item.priceRub !== 'number') return '';
-    return `${item.prefix}${item.priceRub.toLocaleString('ru-RU')} ₫`;
+    if (typeof item.price !== 'number') return '';
+    return `${item.prefix}${item.price.toLocaleString('ru-RU')} ₫`;
 }
 
 function renderServices() {
@@ -147,19 +146,19 @@ function renderServices() {
     grid.innerHTML = filtered
         .map(
             (item) => `
-      <article class="service-card">
+        <article class="service-card">
         <div>
-          <div class="service-card__top">
-            <h3 class="service-card__title">${item.title}</h3>
-            <span class="service-card__price">${formatPrice(item)}</span>
-          </div>
-          <p class="service-card__desc">${item.desc}</p>
+            <div class="service-card__top">
+                <h3 class="service-card__title">${item.title}</h3>
+                <span class="service-card__price">${formatPrice(item)}</span>
+            </div>
+            <p class="service-card__desc">${item.desc}</p>
         </div>
         <div class="service-card__footer">
-          <span class="service-card__time">⏱ ${item.time}</span>
-          <button type="button" class="btn btn--primary btn--sm" data-booking="${item.title}">Записаться</button>
+            <span class="service-card__time"><span class="icon icon--clock" aria-hidden="true"></span> ${item.time}</span>
+            <button type="button" class="btn btn--primary btn--sm" data-booking="${item.title}">Записаться</button>
         </div>
-      </article>
+        </article>
     `
         )
         .join('');
@@ -170,20 +169,13 @@ document.querySelectorAll('.tab-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
         document.querySelectorAll('.tab-btn').forEach((b) => b.classList.remove('active'));
         btn.classList.add('active');
+        document.querySelectorAll('.tab-btn').forEach((b) => b.setAttribute('aria-selected', String(b === btn)));
         activeCat = btn.dataset.cat;
         renderServices();
     });
 });
 
-// Переключение валют
-document.querySelectorAll('.curr-btn').forEach((btn) => {
-    btn.addEventListener('click', () => {
-        document.querySelectorAll('.curr-btn').forEach((b) => b.classList.remove('active'));
-        btn.classList.add('active');
-        activeCurr = btn.dataset.curr;
-        renderServices();
-    });
-});
+
 
 // Слайдер До / После
 const baRange = document.getElementById('baRange');
@@ -216,41 +208,51 @@ if (burgerBtn && mainNav) {
     });
 }
 
-// Модальные окна (делегирование кликов)
-function openBooking(serviceName) {
-    const input = document.getElementById('serviceInput');
-    const modal = document.getElementById('bookingModal');
-    if (input) input.value = serviceName;
-    if (modal) modal.classList.add('open');
+// Модальные окна
+let lastFocused = null;
+
+function openModal(id) {
+    const modal = document.getElementById(id);
+    if (!modal) return;
+    lastFocused = document.activeElement;
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
 }
 
 function closeModal(id) {
     const modal = document.getElementById(id);
-    if (modal) modal.classList.remove('open');
+    if (!modal) return;
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
+    if (!document.querySelector('.modal-backdrop.open')) document.body.style.overflow = '';
+    if (lastFocused) lastFocused.focus();
+}
+
+function openBooking(serviceName) {
+    const input = document.getElementById('serviceInput');
+    if (input) input.value = serviceName;
+    openModal('bookingModal');
 }
 
 document.addEventListener('click', (e) => {
     const bookingBtn = e.target.closest('[data-booking]');
-    if (bookingBtn) {
-        openBooking(bookingBtn.dataset.booking);
-    }
+    if (bookingBtn) openBooking(bookingBtn.dataset.booking);
 
     const closeBtn = e.target.closest('[data-close-modal]');
-    if (closeBtn) {
-        closeModal(closeBtn.dataset.closeModal);
-    }
+    if (closeBtn) closeModal(closeBtn.dataset.closeModal);
 
-    if (e.target.classList.contains('modal-backdrop')) {
-        e.target.classList.remove('open');
-    }
+    if (e.target.classList.contains('modal-backdrop')) closeModal(e.target.id);
+});
+
+document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    document.querySelectorAll('.modal-backdrop.open').forEach((m) => closeModal(m.id));
 });
 
 const openCertsBtn = document.getElementById('openCertsBtn');
 if (openCertsBtn) {
-    openCertsBtn.addEventListener('click', () => {
-        const certsModal = document.getElementById('certsModal');
-        if (certsModal) certsModal.classList.add('open');
-    });
+    openCertsBtn.addEventListener('click', () => openModal('certsModal'));
 }
 
 // Отправка заявки в Telegram
